@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: n8n
+    env: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: GENERIC_TIMEZONE
+        value: Asia/Kolkata
+      - key: N8N_PORT
+        value: 5678
+      - key: N8N_HOST
+        value: your-app-name.onrender.com
+      - key: N8N_EDITOR_BASE_URL
+        value: https://your-app-name.onrender.com/
+      - key: WEBHOOK_URL
+        value: https://your-app-name.onrender.com/
+      - key: N8N_ENCRYPTION_KEY
+        value: some-long-random-string
